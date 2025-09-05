@@ -1,0 +1,136 @@
+.logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 30px;
+    }
+
+   
+    .logo-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: rgb(1, 35, 67);
+      border: 5px solid grey ;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+       color: goldenrod; 
+      font-size: 25px;
+      font-weight: bold;
+      writing-mode: vertical-rl;
+      text-orientation: upright;
+    }
+
+    
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .logo-main {
+      font-weight: bold;
+      display: flex;
+      align-items: baseline;
+    }
+
+    .logo-main .bapu {
+      color: red;
+      font-size: 28px; 
+    }
+
+    .logo-main .g {
+      color: goldenrod;
+      font-size: 28px; 
+    }
+
+    .logo-main .raphics {
+      color: goldenrod;
+      font-size: 21px; 
+      margin-left: 2px;
+      letter-spacing: 1px;
+    }
+
+    .logo-sub {
+      font-size: 11px;
+      color: #333;
+      margin-top: 5px;
+      text-transform: uppercase;
+    }
+
+    .logo-icon1 {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      margin-left: 60px;
+       background: rgb(1, 35, 67);
+      border: 3px solid grey;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: goldenrod;
+      font-size: 15px;
+      font-weight: bold;
+      writing-mode: vertical-rl;
+      text-orientation: upright;
+    }
+
+
+    .logo-main .bapu1 {
+      color: red;
+      font-size: 18px; 
+    }
+
+    .logo-main .g1 {
+      color: goldenrod; 
+      font-size: 18px; 
+    }
+
+    .logo-main .raphics1 {
+      color: goldenrod;
+      font-size: 14px; 
+      margin-left: 2px;
+      letter-spacing: 1px;
+    }
+
+    .logo-sub1 {
+      font-size: 7px;
+      color: #333;
+      margin-top: 5px;
+      text-transform: uppercase;
+    }
+
+   ul {
+      list-style-type: none; 
+      padding-left: 0;
+    }
+
+    ul li {
+      position: relative;
+      padding-left: 35px;  
+      margin: 8px 0;
+    }
+
+    ul li::before {
+      content: "❯";  
+      font-size: 13px;
+      font-weight: 900;
+      position: absolute;
+      left: 0;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 12px;
+      height: 12px;
+      border: 2px ;
+      border-radius: 50%;      
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 14px;
+      background-color: yellow; 
+      color: black;            
+    }
+
+    
